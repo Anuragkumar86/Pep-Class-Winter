@@ -17,7 +17,7 @@ class myQueue{
 
     bool isFull(){
         return front == (rear+1)%n;
-    }
+    }     
     bool isEmpty(){
         return front == -1;
     }
